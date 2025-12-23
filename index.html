@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Heap Visualizer</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0FA3A0, #640aa4);
+    }
+
+    .card {
+      background: white;
+      padding: 100px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      text-align: center;
+      width: 320px;
+    }
+
+    h1 {
+      margin-bottom: 25px;
+      color: #0F172A;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      margin: 10px 0;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      color: white;
+    }
+
+    .min {
+      background: #14B8A6;
+    }
+
+    .max {
+      background: #6366F1;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Heap Visualization</h1>
+    <button class="min" onclick="goMin()">Min Heap</button>
+    <button class="max" onclick="goMax()">Max Heap</button>
+  </div>
+
+  <script>
+    function goMin() {
+      window.location.href = "min.html";
+    }
+
+    function goMax() {
+      window.location.href = "max.html";
+    }
+  </script>
+
+</body>
+</html>

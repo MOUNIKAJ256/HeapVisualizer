@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(
+    135deg,
+    #0FA3A0,
+    #0B8FA8,
+    #0A6FA4
+  );
+  color: #E5E7EB;
+}
+
+/* HEADER */
+header {
+  background: #111827;
+  color: #F1F5F9;
+  font-weight:bold ;
+  padding: 12px;
+  font-size: 20px;
+  text-align: center;
+}
+
+/* CONTROLS */
+.controls {
+  text-align: center;
+  margin: 15px 0;
+}
+
+.controls input {
+  padding: 8px;
+  width: 150px;
+  font-size: 15px;
+}
+
+.controls button {
+  padding: 8px 14px;
+  margin-left: 6px;
+  background: cyan;
+  color: blue grey;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* LAYOUT */
+.container {
+  display: flex;
+  gap: 40px;
+  padding: 20px 40px;
+  align-items: flex-start;
+}
+
+.left-panel {
+  width: 320px;
+}
+
+.right-panel {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* HEAP ARRAY */
+.array {
+  display: grid;
+  grid-template-columns: repeat(8, auto);
+  gap: 8px;
+  margin-bottom: 12px;
+  color: #111827;
+}
+
+.array div {
+  padding: 8px 12px;
+  background: #e0f2f1;
+  border: 1px solid #7d0a79;
+  border-radius: 4px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* LOG */
+.log-container {
+  background: white;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  color: #111827;
+}
+
+#log {
+  max-height: 180px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+.log-entry {
+  margin-bottom: 4px;
+}
+
+/* TIME COMPLEXITY */
+.time-complexity {
+  margin-top: 12px;
+  padding: 10px;
+  background: #f0f9f7;
+  border-left: 5px solid #0F172A;
+  font-size: 15px;
+  font-weight: bold;
+  color: #111827;;
+}
+
+/* CANVAS */
+canvas {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}

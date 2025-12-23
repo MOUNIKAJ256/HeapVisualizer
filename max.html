@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Max Heap Visualization</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header><h1>Max Heap Visualization</h1></header>
+
+<div class="controls">
+  <input type="number" id="value" placeholder="Enter value">
+  <button onclick="insert()">Insert</button>
+  <button onclick="deleteMax()">Delete</button>
+</div>
+
+<div class="container">
+
+  <!-- LEFT SIDE -->
+  <div class="left-panel">
+    <h2>Heap Array</h2>
+    <div id="array" class="array"></div>
+
+    <div class="log-container">
+      <h3><b>Comparison Log</b></h3>
+      <div id="log"></div>
+    </div>
+
+    <div class="time-complexity">
+      ⏱ <b>Time Complexity:</b> <b>O(log n)</b>
+    </div>
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="right-panel">
+    <h2>Heap Tree</h2>
+    <canvas id="canvas" width="900" height="700"></canvas>
+  </div>
+
+</div>
+
+<script src="script-max.js"></script>
+</body>
+</html>
